@@ -51,7 +51,7 @@ Attaches an IAM policy document to an S3 bucket, controlling who can access the 
 
 ```hcl
 module "bucket_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=v1.1.0"
 
   context   = module.this.context
   bucket_id = module.bucket.bucket_id
